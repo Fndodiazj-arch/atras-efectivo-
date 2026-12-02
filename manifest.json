@@ -1,0 +1,16 @@
+{
+  "name": "Efectivo Atrás · Gen Z Payments",
+  "short_name": "EfectivoAtrás",
+  "description": "Investigación sobre adopción de pagos digitales en la Generación Z",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0e1a",
+  "theme_color": "#6366f1",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["research", "education"],
+  "lang": "es"
+}
